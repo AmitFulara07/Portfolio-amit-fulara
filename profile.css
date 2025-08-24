@@ -170,6 +170,26 @@ h2::after {
   animation: pop 0.8s ease-in-out infinite alternate;
 }
 
+/* Education */
+.education-entry {
+  background: var(--darker);
+  padding: var(--space-md);
+  border-radius: var(--border-radius-sm);
+  box-shadow: var(--shadow);
+  margin-bottom: var(--space-lg);
+  transition: var(--transition);
+}
+
+.education-entry:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-5px);
+}
+
+.education-entry h3 {
+  color: var(--accent);
+  margin-bottom: var(--space-sm);
+}
+
 /* Projects */
 .project {
   margin-bottom: var(--space-lg);
@@ -195,6 +215,26 @@ h2::after {
 .show {
   opacity: 1;
   transform: translateY(0);
+}
+
+/* Certifications and Achievements */
+.certifications ul, .achievements ul {
+  list-style: none;
+  padding: 0;
+}
+
+.certifications li, .achievements li {
+  background: var(--darker);
+  padding: var(--space-sm);
+  margin-bottom: var(--space-sm);
+  border-radius: var(--border-radius-sm);
+  border-left: 4px solid var(--primary);
+  transition: var(--transition);
+}
+
+.certifications li:hover, .achievements li:hover {
+  transform: translateX(10px);
+  border-left-color: var(--accent);
 }
 
 /* Footer */
@@ -243,9 +283,9 @@ footer p {
     top: 20px;
     left: 20px;
     z-index: 1000;
-}
+  }
 
-.back-button {
+  .back-button {
     display: flex;
     align-items: center;
     background: rgba(17, 34, 64, 0.8);
@@ -261,19 +301,32 @@ footer p {
     transition: var(--transition);
     backdrop-filter: blur(5px);
     box-shadow: var(--shadow);
-}
+  }
 
-.back-button:hover {
+  .back-button:hover {
     background: rgba(255, 209, 102, 0.1);
     border-color: var(--accent);
     transform: translateX(-3px);
-}
+  }
 
-.back-button i {
+  .back-button i {
     margin-right: 5px;
     font-size: 1.2rem;
     color: var(--accent);
-}
+  }
+
+  /* Navigation header styles */
+  .nav-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+  }
+  
+  .back-button-container {
+    display: flex;
+    align-items: center;
+  }
 
 
 }
